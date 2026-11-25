@@ -3,6 +3,7 @@ source: https://www.d20pfsrd.com/bestiary/monster-listings/undead/banshee/
 # quick rules: +2 on all rolls incl. damage and special ability DCs, +4 AC/CMD, +2 hp/HD.
 # Init 15+2 = 17. Touch 26+2 = +28, 14d6+2. Terror and wail DC 23+2 = 25.
 # hp 161 + 38 = 199. AC 30 (touch 30, ff 18). Saves Fort +12, Ref +21, Will +20.
+# Wail damage house-ruled to 14d6 (Matt, 2026-11-25).
 # Homebrew druid SLAs at CL 13. SLA DC = 10 + spell level + Cha mod (+4) + 2 (advanced).
 init: 17
 cl: 13
@@ -47,6 +48,6 @@ abilities:
       Frequency: 1/minute, full-round action; lasts until Druir's next turn
       Area: 40 ft.; creatures there when it starts or ending their turn there save once per wail
       Fort Save: DC25 (-4 if under a fear effect)
-      Failed Save: 140 damage (sonic death effect)
+      Failed Save: "[[14d6]] sonic damage (house rule: RAW is 140; still a death effect for immunities)"
       Successful Save: Sickened for [[1d6]] rounds
       Interrupt: If Druir is damaged mid-wail, Will save DC 15 + damage taken or the wail ends
