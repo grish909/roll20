@@ -1,0 +1,38 @@
+source: https://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/purple-worm/
+# Purple worm (CR 12) + advanced (CR +1) + giant (CR +1) = CR 14, quick rules for both:
+#   advanced: +2 on all rolls incl. damage and special ability DCs, +4 AC/CMD, +2 hp/HD
+#   giant: +2 on Str/Con rolls, +2 hp/HD, -1 on Dex rolls
+# Init -2 +2 -1 = -1. Bite/sting +25 +2 +2 = +29, damage +12 +2 +2 = +16. Grapple CMB 36 +2 +2 = 40.
+# Poison DC 25 +2 (advanced) +2 (Con-based, matches the giant rebuild's +4 Con) = 29.
+# hp 200 + 4x16 = 264 (stomach hp = 1/10 = 26). AC 29. Saves Fort +21, Ref +9, Will +6.
+# Session 165 (Druir's tomb): the keeper.
+init: -1
+cmb: 40
+
+attacks:
+  bite:
+    bonus: 29
+    damage: 4d8+16
+    type: P,S
+    crit: 19
+    grab: true
+  sting:
+    bonus: 29
+    damage: 2d8+16
+    type: P
+    poison: true
+
+poison:
+  dc: 29
+  frequency: 1/round for 6 rounds
+  effect: "[[1d4]] Str damage"
+  cure: 3 consecutive saves
+
+maintain:
+  note: On success, may attempt to swallow whole instead of dealing bite damage
+
+swallowWhole:
+  damage: 4d8+16
+  type: B
+  ac: 21
+  hp: 26

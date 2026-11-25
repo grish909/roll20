@@ -1,0 +1,52 @@
+source: https://www.d20pfsrd.com/bestiary/monster-listings/undead/banshee/
+# Druir the Sad (Wasteland Marches session 165): banshee (CR 13) + advanced template (CR +1) = CR 14,
+# quick rules: +2 on all rolls incl. damage and special ability DCs, +4 AC/CMD, +2 hp/HD.
+# Init 15+2 = 17. Touch 26+2 = +28, 14d6+2. Terror and wail DC 23+2 = 25.
+# hp 161 + 38 = 199. AC 30 (touch 30, ff 18). Saves Fort +12, Ref +21, Will +20.
+# Homebrew druid SLAs at CL 13. SLA DC = 10 + spell level + Cha mod (+4) + 2 (advanced).
+init: 17
+cl: 13
+
+attacks:
+  touch:
+    label: Incorporeal Touch
+    bonus: 28
+    vs: Touch
+    damage: 14d6+2
+    type: Negative Energy
+    fields:
+      Terror: Will DC25 or cower for [[1d3]] rounds (see terror)
+
+slas:
+  wallOfThorns:
+    frequency: 1/day
+    fields:
+      Save: None (no SR)
+      Area: Up to 26 10x10x5-ft. blocks, medium range (230 ft.), 130 minutes
+      Damage (P): 25 minus AC (ignoring Dex and dodge) per round of movement in the wall; creatures in the area when cast take it at once and are caught
+      Break Through: Full-round Str check; 5 ft. per 5 points over 20
+      Druir: Incorporeal, passes through freely
+  transmuteRockToMud:
+    frequency: 1/day
+    save: Ref DC21 half (ceiling collapse only)
+    fields:
+      Area: Up to 26 10-ft. cubes of natural rock, medium range (230 ft.)
+      In the Mud: Sink hip- or chest-deep; speed 5 ft.; -2 on attack rolls and AC
+      Ceiling Collapse (B): "[[8d6]] to anyone beneath"
+
+abilities:
+  terror:
+    label: Terror (Su)
+    fields:
+      Trigger: Damaged by the incorporeal touch
+      Will Save: DC25 negates
+      Effect: Cower for [[1d3]] rounds. Dispellable fear protection on the target is hit by greater dispel magic (CL 14) first. Mind-affecting fear.
+  wail:
+    label: Wail (Su)
+    fields:
+      Frequency: 1/minute, full-round action; lasts until Druir's next turn
+      Area: 40 ft.; creatures there when it starts or ending their turn there save once per wail
+      Fort Save: DC25 (-4 if under a fear effect)
+      Failed Save: 140 damage (sonic death effect)
+      Successful Save: Sickened for [[1d6]] rounds
+      Interrupt: If Druir is damaged mid-wail, Will save DC 15 + damage taken or the wail ends

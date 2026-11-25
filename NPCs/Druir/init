@@ -1,0 +1,1 @@
+&{template:default} {{name=**Initiative**}} {{**Roll:**=[[1d20 + 17 &{tracker}]] }} {{**Modifier:**= +17}}

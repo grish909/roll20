@@ -1,0 +1,1 @@
+&{template:default} {{name=**Terror (Su)**}} {{**Trigger:**= Damaged by the incorporeal touch}} {{**Will Save:**= DC25 negates}} {{**Effect:**= Cower for [[1d3]] rounds. Dispellable fear protection on the target is hit by greater dispel magic (CL 14) first. Mind-affecting fear.}}
