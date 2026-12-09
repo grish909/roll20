@@ -72,6 +72,12 @@ abilities:
       Aura: 30 ft.
       Effect: As desecrate, doubled, with his armour as the altar
       Positive Energy: Channeling, lay on hands and healing spells in the aura need a concentration check (DC25) or are lost
+  hearthAsh:
+    label: Hearth Ash (urns)
+    fields:
+      Trigger: An urn is opened (this wakes Arx)
+      Area: 20-ft. spread, 3 rounds; 20% concealment
+      Fort Save: DC26 or fatigued (the cold seeps in)
   undeadMastery:
     label: Undead Mastery (Su)
     fields:
