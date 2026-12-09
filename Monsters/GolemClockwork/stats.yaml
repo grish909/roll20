@@ -1,0 +1,37 @@
+source: https://www.d20pfsrd.com/bestiary/monster-listings/constructs/golem/golem-clockwork/
+# Clockwork golem (CR 12), as printed except: wall of gears and death burst DCs raised from 18 to 25
+# (house rule for the red party, tomb of Arx the Imminent: the keeper's two golems).
+# hp 118, AC 26 (touch 10, ff 25), Fort +5, Ref +6, Will +5. DR 10/adamantine. Reach 10 ft. Speed 30 ft.
+# Immune to magic (any spell or SLA that allows SR). Grease hastes it 1d6 rounds;
+# rusting grasp deals normal damage and staggers it 1d6 rounds.
+init: 1
+cmb: 29                     # +25, +4 grapple
+
+attacks:
+  slam:
+    bonus: 23
+    damage: 2d10+8
+    type: B
+    grab: true
+
+fullAttacks:
+  slamFA: [slam, slam]
+
+maintain:
+  note: "On success, grind: +[[2d10+12]] slashing"
+
+abilities:
+  wallOfGears:
+    label: Wall of Gears (Su)
+    fields:
+      Action: Standard; reverts as a move action, no other actions in this form
+      Area: 10x10 ft. or 5x20 ft.
+      Damage (S): "[[15d6]] to anything passing through"
+      Ref Save: DC25 to leap aside when the wall forms in your space
+  deathBurst:
+    label: Death Burst (Ex)
+    fields:
+      Trigger: Reduced to 0 hp or fewer
+      Area: 10-ft. burst
+      Ref Save: DC25 half
+      Damage (S): "[[12d6]]"

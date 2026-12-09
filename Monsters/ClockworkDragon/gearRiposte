@@ -1,0 +1,1 @@
+&{template:default} {{name=**Gear Riposte (Ex)**}} {{**Frequency:**= 1/round, immediate action when hit by a melee attack}} {{**Attack vs AC:**= [[1d20 + 32]] (tail slap at the attacker)}} {{**Damage (B):**= [[2d6+8]]}}

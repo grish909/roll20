@@ -1,0 +1,1 @@
+&{template:default} {{name=**Full Attack**}} {{**Attack 1 vs AC:**= [[1d20 + 20]]}} {{**Damage 1 (P):**= [[1d8+9]]}} {{**Range 1:**= 30 ft. increment (-2 per increment past the first)}} {{**Attack 2 vs AC:**= [[1d20 + 15]]}} {{**Damage 2 (P):**= [[1d8+9]]}} {{**Range 2:**= 30 ft. increment (-2 per increment past the first)}}

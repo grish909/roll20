@@ -1,0 +1,55 @@
+source: https://www.d20pfsrd.com/bestiary/monster-listings/constructs/clockwork/clockwork-dragon/
+# Clockwork dragon (CR 16) + advanced template = CR 17: the keeper of Arx's tomb.
+# Advanced: +2 on rolls, damage and DCs, +4 AC, +2 hp/HD. hp 177 + 50 = 227.
+# AC 38 (touch 18, ff 32). Fort +10, Ref +16, Will +10. Reach 15 ft. Speed 60 ft., fly 100 ft. (average), swim 60 ft.
+# DR 15/adamantine, resist fire 20, SR 27, immune construct traits, vulnerable to electricity.
+# House rules: breath 16d6 (was 14d6) and DC 27 (was 24); self-destruction DC 27; gear riposte (new),
+# so it still acts if the party burns it in round 1.
+init: 10
+
+attacks:
+  bite:
+    bonus: 37
+    damage: 4d6+14
+    type: P
+    fields:
+      Adamantine: Ignores hardness below 20
+  claw:
+    bonus: 37
+    damage: 2d8+14
+    type: S
+  tail:
+    label: Tail Slap
+    bonus: 32
+    damage: 2d6+8
+    type: B
+  wing:
+    bonus: 32
+    damage: 2d6+8
+    type: B
+
+fullAttacks:
+  fullAttack: [bite, claw, claw, tail, wing, wing]
+
+abilities:
+  breathWeapon:
+    label: Breath Weapon (Su)
+    fields:
+      Frequency: Every [[1d4]] rounds
+      Area: 100-ft. line
+      Ref Save: DC27 half
+      Damage (Fire): "[[16d6]]"
+  gearRiposte:
+    label: Gear Riposte (Ex)
+    fields:
+      Frequency: 1/round, immediate action when hit by a melee attack
+      Attack vs AC: "[[1d20 + 32]] (tail slap at the attacker)"
+      Damage (B): "[[2d6+8]]"
+  selfDestruction:
+    label: Self-Destruction (Ex)
+    fields:
+      Trigger: At 22 hp or less it explodes on its next turn
+      Area: 20-ft. radius
+      Ref Save: DC27 half
+      Damage (S): "[[10d6]]"
+      Damage (Fire): "[[10d6]]"

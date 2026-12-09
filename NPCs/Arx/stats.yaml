@@ -1,0 +1,78 @@
+source: homebrew (Wasteland Marches); graveknight template rules from https://www.d20pfsrd.com/bestiary/monster-listings/templates/graveknight-cr-2/
+# Arx the Imminent: cyclops graveknight in heavy armour, about CR 18 (with 3 risen honour guards, about CR 19).
+# Built to the CR 18 targets, offence pushed for the red party: hp 300, AC 35 (touch 11, ff 34),
+# Fort +18, Ref +12, Will +16. DR 10/magic, channel resistance +4, SR 29, immune cold, electricity and undead traits.
+# Large; reach 10 ft. (20 ft. with the glaive, which can't hit adjacent foes; spiked gauntlet for those).
+# Ruinous revivification: cold. Sandi, Worthington and Meri are vulnerable to cold (+50%).
+# Nesryn is immune to negative energy, so none of his damage is negative energy.
+# Turns: acts on his initiative and again at initiative -10; the second turn is a standard action only.
+init: 8
+
+attacks:
+  glaive:
+    label: +3 Cyclopean Glaive (reach 20 ft.)
+    bonus: [30, 25, 20]
+    damage: 2d8+19
+    type: S
+    multiplier: 3
+    fields:
+      Channel Destruction (Cold): "[[4d6]]"
+  gauntlet:
+    label: Spiked Gauntlet (adjacent foes)
+    bonus: [28, 23, 18]
+    damage: 1d6+12
+    type: P
+    fields:
+      Channel Destruction (Cold): "[[4d6]]"
+
+fullAttacks:
+  glaiveFA: [glaive, glaive, glaive]
+  gauntletFA: [gauntlet, gauntlet, gauntlet]
+
+slas:
+  sealingGlyph:
+    label: Sealing Glyph
+    frequency: 1/day, swift action
+    cl: 18
+    fields:
+      Effect: A wall of force (CL 18) rises along a carved line in the chamber floor; place it to split the melee from the casters
+      Duration: 18 rounds
+
+abilities:
+  devastatingBlast:
+    label: Devastating Blast (Su)
+    fields:
+      Frequency: 3/day, standard action
+      Area: 60-ft. line (house rule; RAW is a 30-ft. cone)
+      Ref Save: DC28 half
+      Damage (Cold): "[[12d6]]"
+      Painting: If the line crosses Josephine's easel, the canvas saves at +0 against DC 28 or is ruined
+  imminentDoom:
+    label: Imminent Doom (Su)
+    fields:
+      Declare: Free action on his first turn each round; point at one creature he can see and name its doom
+      Lands: End of his first turn next round, as a free action
+      Attack vs AC: "[[1d20cs>20 + 30]] (a hit is a confirmed crit, x3)"
+      Damage (S): "[[6d8+57]]"
+      Channel Destruction (Cold): "[[4d6]]"
+      Broken If: The party deals him 60+ damage first, OR the target is out of his reach and sight when it lands, OR an ally stands adjacent to the target and takes the blow instead
+  holdTheLine:
+    label: Hold the Line (Ex)
+    fields:
+      Attacks of Opportunity: Up to 5 a round, anywhere in his reach (flyers included)
+      Effect: A creature hit by his attack of opportunity stops moving (as Stand Still)
+  flashOfInsight:
+    label: Flash of Insight (Su)
+    fields:
+      Frequency: 3/day, immediate action
+      Effect: Before rolling, choose the exact result of one die roll he makes
+  sacrilegiousAura:
+    label: Sacrilegious Aura (Su)
+    fields:
+      Aura: 30 ft.
+      Effect: As desecrate, doubled, with his armour as the altar
+      Positive Energy: Channeling, lay on hands and healing spells in the aura need a concentration check (DC25) or are lost
+  undeadMastery:
+    label: Undead Mastery (Su)
+    fields:
+      Effect: In round 3, three destroyed honour guards rise and fight for him (use CyclopsHonourGuard)

@@ -1,0 +1,43 @@
+source: homebrew (Wasteland Marches, tomb of Arx the Imminent); numbers from the Monster Statistics by CR table
+# Arx's honour guard: Large cyclops skeletal champion in heavy armour, trident and heavy shield.
+# Built to targets, not from a base creature. Offence pushed to about CR 16 (red party has AC 21-45),
+# defence about CR 12: hp 150, AC 27 (28 in shield wall), Fort +10, Ref +9, Will +11.
+# DR 5/bludgeoning, channel resistance +4, immune cold, undead traits. Reach 10 ft. Speed 30 ft.
+# Fight 1: 6 guards in 2 waves of 3 (each wave about CR 15.5; about CR 17 if both waves overlap).
+# Fight 3: 3 rise again in round 3 (Arx's undead mastery).
+init: 5
+
+attacks:
+  trident:
+    label: Cyclopean Trident
+    bonus: [25, 20]
+    damage: 2d6+12
+    type: P
+  javelin:
+    bonus: [20, 15]
+    damage: 1d8+9
+    type: P
+    fields:
+      Range: 30 ft. increment (-2 per increment past the first)
+
+fullAttacks:
+  tridentFA: [trident, trident]
+  javelinFA: [javelin, javelin]
+
+abilities:
+  spearVolley:
+    label: Spear Volley (Ex)
+    fields:
+      Frequency: 1/wave; full-round action taken together by every guard in the wave
+      Area: 20-ft. radius within 120 ft. (reaches flyers)
+      Ref Save: DC26 half
+      Damage (P): "[[10d6]]"
+  shieldWall:
+    label: Shield Wall (Ex)
+    fields:
+      Effect: A guard adjacent to another guard gets +1 shield AC (AC 28) and can't be flanked
+  flashOfInsight:
+    label: Shared Flash of Insight (Su)
+    fields:
+      Frequency: 1/wave, shared by the wave; immediate action
+      Effect: Before rolling, choose the exact result of one die roll a guard makes (an attack, a save or a confirmation)
