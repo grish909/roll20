@@ -71,6 +71,7 @@ A pre-commit hook (`.githooks/pre-commit`) runs the linter and `build.py --check
 
 When a new convention is added here, add a matching check to `lint.py` if it can be checked mechanically.
 
+- Macros post to chat where players see them. Keep GM-only details out of the output: frequencies/uses per day, triggers and HP thresholds, "broken if" conditions, hidden item bonuses (+3), AC numbers, plot notes. Put those as `# GM:` comments in `stats.yaml` instead. (Arx, ClockworkDragon, GolemClockwork, CyclopsHonourGuard, Traps/gearPit follow this.)
 - Inline rolls (`[[ ]]`) may contain only dice math and `?{}` queries — put situational notes like "+3 if metal armour" in their own field, e.g. `{{**Metal Armour:**= +3 to attack vs targets in metal armour}}`.
 
 ## Sourcing stat blocks

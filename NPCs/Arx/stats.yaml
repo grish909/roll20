@@ -10,7 +10,7 @@ init: 8
 
 attacks:
   glaive:
-    label: +3 Cyclopean Glaive (reach 20 ft.)
+    label: Cyclopean Glaive (reach 20 ft.)  # +3; label hides the bonus from players
     bonus: [30, 25, 20]
     damage: 2d8+19
     type: S
@@ -29,33 +29,30 @@ fullAttacks:
   glaiveFA: [glaive, glaive, glaive]
   gauntletFA: [gauntlet, gauntlet, gauntlet]
 
-slas:
+# Player-facing: macros show only what the table sees. GM notes live in comments.
+abilities:
+  # Sealing Glyph: 1/day, swift action, wall of force CL 18 along the carved line; place it to split the melee from the casters.
   sealingGlyph:
     label: Sealing Glyph
-    frequency: 1/day, swift action
-    cl: 18
     fields:
-      Effect: A wall of force (CL 18) rises along a carved line in the chamber floor; place it to split the melee from the casters
+      Effect: A wall of force rises along the carved line in the floor
       Duration: 18 rounds
-
-abilities:
   devastatingBlast:
     label: Devastating Blast (Su)
     fields:
-      Frequency: 3/day, standard action
-      Area: 60-ft. line (house rule; RAW is a 30-ft. cone)
+      # GM: 3/day, standard action. 60-ft. line is a house rule (RAW 30-ft. cone).
+      # GM: if the line crosses Josephine's easel, the canvas saves at +0 vs DC 28 or is ruined.
+      Area: 60-ft. line
       Ref Save: DC28 half
       Damage (Cold): "[[12d6]]"
-      Painting: If the line crosses Josephine's easel, the canvas saves at +0 against DC 28 or is ruined
   imminentDoom:
     label: Imminent Doom (Su)
     fields:
-      Declare: Free action on his first turn each round; point at one creature he can see and name its doom
-      Lands: End of his first turn next round, as a free action
+      # GM: declare as a free action on his first turn (point at a creature he can see); lands at the end of his first turn next round.
+      # GM: broken if the party deals him 60+ damage first, the target is out of his reach and sight, or an adjacent ally takes the blow.
       Attack vs AC: "[[1d20cs>20 + 30]] (a hit is a confirmed crit, x3)"
       Damage (S): "[[6d8+57]]"
       Channel Destruction (Cold): "[[4d6]]"
-      Broken If: The party deals him 60+ damage first, OR the target is out of his reach and sight when it lands, OR an ally stands adjacent to the target and takes the blow instead
   holdTheLine:
     label: Hold the Line (Ex)
     fields:
@@ -64,21 +61,23 @@ abilities:
   flashOfInsight:
     label: Flash of Insight (Su)
     fields:
-      Frequency: 3/day, immediate action
+      # GM: 3/day, immediate action.
       Effect: Before rolling, choose the exact result of one die roll he makes
   sacrilegiousAura:
     label: Sacrilegious Aura (Su)
     fields:
       Aura: 30 ft.
-      Effect: As desecrate, doubled, with his armour as the altar
+      # GM: his armour is the altar.
+      Effect: As desecrate, doubled
       Positive Energy: Channeling, lay on hands and healing spells in the aura need a concentration check (DC25) or are lost
   hearthAsh:
     label: Hearth Ash (urns)
     fields:
-      Trigger: An urn is opened (this wakes Arx)
+      # GM: triggered by opening an urn, which wakes Arx.
       Area: 20-ft. spread, 3 rounds; 20% concealment
       Fort Save: DC26 or fatigued (the cold seeps in)
   undeadMastery:
     label: Undead Mastery (Su)
     fields:
-      Effect: In round 3, three destroyed honour guards rise and fight for him (use CyclopsHonourGuard)
+      # GM: round 3; use CyclopsHonourGuard.
+      Effect: Three destroyed honour guards rise and fight for him

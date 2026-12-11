@@ -28,16 +28,16 @@ abilities:
   spearVolley:
     label: Spear Volley (Ex)
     fields:
-      Frequency: 1/wave; full-round action taken together by every guard in the wave
+      # GM: 1/wave; full-round action taken together by every guard in the wave.
       Area: 20-ft. radius within 120 ft. (reaches flyers)
       Ref Save: DC26 half
       Damage (P): "[[10d6]]"
   shieldWall:
     label: Shield Wall (Ex)
     fields:
-      Effect: A guard adjacent to another guard gets +1 shield AC (AC 28) and can't be flanked
+      Effect: A guard adjacent to another guard gets +1 shield AC and can't be flanked
   flashOfInsight:
     label: Shared Flash of Insight (Su)
     fields:
-      Frequency: 1/wave, shared by the wave; immediate action
+      # GM: 1/wave, shared by the wave; immediate action.
       Effect: Before rolling, choose the exact result of one die roll a guard makes (an attack, a save or a confirmation)

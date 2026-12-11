@@ -35,20 +35,20 @@ abilities:
   breathWeapon:
     label: Breath Weapon (Su)
     fields:
-      Frequency: Every [[1d4]] rounds
+      # GM: recharges every 1d4 rounds.
       Area: 100-ft. line
       Ref Save: DC27 half
       Damage (Fire): "[[16d6]]"
   gearRiposte:
     label: Gear Riposte (Ex)
     fields:
-      Frequency: 1/round, immediate action when hit by a melee attack
+      # GM: 1/round, immediate action when hit by a melee attack.
       Attack vs AC: "[[1d20 + 32]] (tail slap at the attacker)"
       Damage (B): "[[2d6+8]]"
   selfDestruction:
     label: Self-Destruction (Ex)
     fields:
-      Trigger: At 22 hp or less it explodes on its next turn
+      # GM: at 22 hp or less it explodes on its next turn.
       Area: 20-ft. radius
       Ref Save: DC27 half
       Damage (S): "[[10d6]]"

@@ -1,1 +1,1 @@
-&{template:default} {{name=**Gear-Pit**}} {{**Trigger:**= Weight on the floor (Perception DC30, Disable DC30); resets after 1 round; flyers pass over}} {{**Reflex Save:**= DC26 to grab the edge}} {{**Falling Damage (B):**= [[3d6]]}} {{**Gear Damage (S):**= [[8d6]]}} {{**In the shaft:**= Climb DC30 to get out; use gearPitGrind each round}} {{**Chute:**= Next round, carried out prone beside G1's plinth in the workshop}}
+&{template:default} {{name=**Gear-Pit**}} {{**Reflex Save:**= DC26 to grab the edge}} {{**Falling Damage (B):**= [[3d6]]}} {{**Gear Damage (S):**= [[8d6]]}}

@@ -1,1 +1,1 @@
-&{template:default} {{name=**Self-Destruction (Ex)**}} {{**Trigger:**= At 22 hp or less it explodes on its next turn}} {{**Area:**= 20-ft. radius}} {{**Ref Save:**= DC27 half}} {{**Damage (S):**= [[10d6]]}} {{**Damage (Fire):**= [[10d6]]}}
+&{template:default} {{name=**Self-Destruction (Ex)**}} {{**Area:**= 20-ft. radius}} {{**Ref Save:**= DC27 half}} {{**Damage (S):**= [[10d6]]}} {{**Damage (Fire):**= [[10d6]]}}

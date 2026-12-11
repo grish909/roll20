@@ -24,14 +24,14 @@ abilities:
   wallOfGears:
     label: Wall of Gears (Su)
     fields:
-      Action: Standard; reverts as a move action, no other actions in this form
+      # GM: standard action; reverts as a move action, no other actions in this form.
       Area: 10x10 ft. or 5x20 ft.
       Damage (S): "[[15d6]] to anything passing through"
       Ref Save: DC25 to leap aside when the wall forms in your space
   deathBurst:
     label: Death Burst (Ex)
     fields:
-      Trigger: Reduced to 0 hp or fewer
+      # GM: triggers when reduced to 0 hp or fewer.
       Area: 10-ft. burst
       Ref Save: DC25 half
       Damage (S): "[[12d6]]"
